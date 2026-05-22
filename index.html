@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flag Guessr</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="page-shell">
+        <div class="background-grid"></div>
+
+        <main class="container">
+
+            <header class="topbar">
+                <div class="logo-wrap">
+                    <div class="logo" aria-hidden="true"></div>
+                    <div>
+                        <p class="eyebrow">World Challenge</p>
+                        <h2>Flag Guessr</h2>
+                    </div>
+                </div>
+
+                <div class="hud" aria-label="Game progress">
+                    <span id="flagNumber">0</span>
+                    <span class="slash">/</span>
+                    <span id="flagTotal">0</span>
+                </div>
+            </header>
+
+            <section class="game-card" aria-labelledby="gameTitle">
+                <div>
+                    <div class="title-row">
+                        <p class="eyebrow">Daily practice</p>
+                        <span id="categoryBadge" class="category-badge">Flags</span>
+                    </div>
+                    <h1 id="gameTitle">Guess the Flag</h1>
+                    <p class="subtitle">Type the country, state, region, territory, or island name.</p>
+                </div>
+
+                <div class="mode-panel" aria-label="Flag category">
+                    <div class="mode-panel-header">
+                        <span>Choose category</span>
+                        <span id="modeCount">0 flags</span>
+                    </div>
+                    <div class="mode-grid">
+                        <button class="mode-button is-active" type="button" data-mode="all">All</button>
+                        <button class="mode-button" type="button" data-mode="countries">Countries</button>
+                        <button class="mode-button" type="button" data-mode="territories">Territories</button>
+                        <button class="mode-button" type="button" data-mode="regions">Regions</button>
+                        <button class="mode-button" type="button" data-mode="states">States</button>
+                        <button class="mode-button" type="button" data-mode="cities">Cities</button>
+                        <button class="mode-button" type="button" data-mode="pride">Pride</button>
+                        <button class="mode-button" type="button" data-mode="organizations">Organizations</button>
+                        <button class="mode-button" type="button" data-mode="fictional">Fictional</button>
+                    </div>
+                </div>
+
+                <div class="progress-track" aria-hidden="true">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+
+                <div id="flagBox" class="flag-stage"></div>
+
+                <form id="guessForm" class="input-row">
+                    <input id="input" placeholder="Type your guess..." autocomplete="off" />
+                    <button type="submit">Submit</button>
+                </form>
+
+                <div id="result" role="status" aria-live="polite"></div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
