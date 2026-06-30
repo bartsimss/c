@@ -436,8 +436,22 @@ const territories = [
 
 
 const prideFlags = [
-    // Add future files like this:
-    // F('progress pride', 'pride')
+    F('aromantic', 'pride'),
+    F('asexual', 'pride'),
+    F('bisexual', 'pride'),
+    F('demisexual', 'pride'),
+    F('gay men', 'pride'),
+    F('genderfluid', 'pride'),
+    F('intergender', 'pride'),
+    F('intersex inclusive progress', 'pride'),
+    F('intersex', 'pride'),
+    F('lesbian', 'pride'),
+    F('non binary', 'pride'),
+    F('omnisexual', 'pride'),
+    F('pansexual', 'pride'),
+    F('polyamory', 'pride'),
+    F('straight ally', 'pride'),
+    F('transgender', 'pride')
 ];
 
 
