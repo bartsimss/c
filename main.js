@@ -19,7 +19,7 @@ const cities = [
     F('chatham islands', 'cities'),
     F('hokkaido', 'cities'),
     F('jakarta', 'cities'),
-    F('kyoto refecture', 'cities'),
+    F('kyoto prefecture', 'cities'),
     F('moscow', 'cities'),
     F('nagasaki', 'cities'),
     F('new delhi', 'cities'),
@@ -78,7 +78,7 @@ const countries = [
     F('croatia', 'countries'),
     F('cuba', 'countries'),
     F('cyprus', 'countries'),
-    F('czech republic', 'countries'),
+    F('czechia', 'countries'),
     F('democratic peoples republic of korea', 'countries'),
     F('democratic republic of the congo', 'countries'),
     F('denmark', 'countries'),
@@ -434,32 +434,6 @@ const territories = [
     F('wallis and futuna', 'territories')
 ];
 
-
-const prideFlags = [
-    F('aromantic', 'pride'),
-    F('asexual', 'pride'),
-    F('bisexual', 'pride'),
-    F('demisexual', 'pride'),
-    F('gay men', 'pride'),
-    F('genderfluid', 'pride'),
-    F('intergender', 'pride'),
-    F('intersex inclusive progress', 'pride'),
-    F('intersex', 'pride'),
-    F('lesbian', 'pride'),
-    F('non binary', 'pride'),
-    F('omnisexual', 'pride'),
-    F('pansexual', 'pride'),
-    F('polyamory', 'pride'),
-    F('straight ally', 'pride'),
-    F('transgender', 'pride')
-];
-
-
-const fictional = [
-    // Add future files like this:
-    // F('gondor', 'fictional')
-];
-
 const CATEGORY_CONFIG = {
     all: {
         label: 'All flags',
@@ -546,10 +520,6 @@ function submitGuess(event) {
     const guess = normalize(elements.input.value);
     const answer = normalize(state.current.name);
 
-    if (!guess) {
-        showResult('Make a guess first.', 'is-wrong');
-        return;
-    }
 
     if (guess === answer) {
         state.score += 1;
