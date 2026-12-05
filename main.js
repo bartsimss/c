@@ -443,9 +443,7 @@ const CATEGORY_CONFIG = {
             ...territories,
             ...states,
             ...regions,
-            ...prideFlags,
             ...organizations,
-            ...fictional
         ]
     },
     countries: { label: 'Countries', pool: () => countries },
@@ -453,9 +451,7 @@ const CATEGORY_CONFIG = {
     regions: { label: 'Regions', pool: () => regions },
     states: { label: 'States', pool: () => states },
     cities: { label: 'Cities', pool: () => cities },
-    pride: { label: 'Pride flags', pool: () => prideFlags },
     organizations: { label: 'Organizations', pool: () => organizations },
-    fictional: { label: 'Fictional flags', pool: () => fictional }
 };
 
 const elements = {
@@ -591,9 +587,7 @@ function showEmptyMode() {
 
 function getArrayName(mode) {
     const names = {
-        pride: 'prideFlags',
         organizations: 'organizations',
-        fictional: 'fictional'
     };
 
     return names[mode] || mode;
